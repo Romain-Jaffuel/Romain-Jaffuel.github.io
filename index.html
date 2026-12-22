@@ -28,6 +28,14 @@
         <a class="navbar-item" href="#projects">Projects</a>
         <a class="navbar-item" href="#contact">Contact</a>
         </div>
+        <div class="navbar-end">
+        <div class="navbar-item cv-nav">
+            <a class="button cv-button" href="assets/docs/cv-romain-jaffuel.pdf" target="_blank" rel="noopener">
+                <span class="icon"><i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i></span>
+                <span>Resume<span class="cv-label-long"> (PDF)</span></span>
+            </a>
+        </div>
+        </div>
     </div>
     </nav>
 
@@ -56,7 +64,7 @@
 
     <section id="resume" class="section">
         <div class="container">
-            <h2 class="title">Resume</h2>
+            <h2 class="title"><a class="cv-title-link" href="assets/docs/cv-romain-jaffuel.pdf" target="_blank" rel="noopener" title="Open the resume (PDF)">Resume <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i></a></h2>
             <div class="columns">
                 <div class="column is-two-thirds">
 
@@ -198,26 +206,25 @@
 
                 </div>
                 <div class="column">
-                    <div class="columns is-multiline is-mobile">
-                        <div class="column is-one-third"><img src="assets/img/logos/python.png" alt="Python Logo"></div>
-                        <div class="column is-one-third"><img src="assets/img/logos/scikit-learn.png" alt="Scikit-learn Logo"></div>
-                        <div class="column is-one-third"><img src="assets/img/logos/pytorch.png" alt="PyTorch Logo"></div>
-                        <div class="column is-one-third"><img src="assets/img/logos/r.png" alt="R Logo"></div>
-                        <div class="column is-one-third"><img src="assets/img/logos/overleaf.png" alt="Overleaf Logo"></div>
-                        <div class="column is-one-third"><img src="assets/img/logos/kepler.png" alt="Kepler Logo"></div>
-                        <div class="column is-one-third"><img src="assets/img/logos/machine-learning.png" alt="ML Logo"></div>
-                        <div class="column is-one-third"><img src="assets/img/logos/rnn.png" alt="RNN Logo"></div>
-                        <div class="column is-one-third"><img src="assets/img/logos/baed.png" alt="BAED Logo"></div>
-                        <div class="column is-one-third"><img src="assets/img/logos/emzd-p.png" alt="EMZD Logo"></div>
-                        <div class="column is-one-third"><img src="assets/img/logos/oeri.png" alt="OERI Logo"></div>
-                        <div class="column is-one-third"><img src="assets/img/logos/mun.jpg" alt="MUN Logo"></div>
-                    </div>
-
-                    <div class="cv-block">
-                        <a href="assets/docs/cv-romain-jaffuel.pdf" target="_blank" rel="noopener">
-                            <i class="fa-solid fa-file-lines" aria-hidden="true"></i>
-                            <span>Full resume (PDF)</span>
-                        </a>
+                    <div class="logo-grid">
+                        <img src="assets/img/logos/python.png" alt="Python Logo">
+                        <img src="assets/img/logos/scikit-learn.png" alt="Scikit-learn Logo">
+                        <img src="assets/img/logos/pytorch.png" alt="PyTorch Logo">
+                        <img src="assets/img/logos/ultralytics.png" alt="Ultralytics Logo">
+                        <img src="assets/img/logos/opencv.png" alt="OpenCV Logo">
+                        <img src="assets/img/logos/ffmpeg.png" alt="FFmpeg Logo">
+                        <img src="assets/img/logos/machine-learning.png" alt="ML Logo">
+                        <img src="assets/img/logos/rnn.png" alt="RNN Logo">
+                        <img src="assets/img/logos/r.png" alt="R Logo">
+                        <img src="assets/img/logos/baed.png" alt="BAED Logo">
+                        <img src="assets/img/logos/mun.jpg" alt="MUN Logo">
+                        <img src="assets/img/logos/oeri.png" alt="OERI Logo">
+                        <img src="assets/img/logos/emzd-p.png" alt="EMZD Logo">
+                        <img src="assets/img/logos/ilia-uni.png" alt="Ilia State University Logo">
+                        <img src="assets/img/logos/overleaf.png" alt="Overleaf Logo">
+                        <img src="assets/img/logos/sql.png" alt="SQL Logo">
+                        <img src="assets/img/logos/kepler.png" alt="Kepler Logo">
+                        <img src="assets/img/logos/linux.png" alt="Linux Logo">
                     </div>
                 </div>
             </div>
@@ -228,9 +235,9 @@
     <section id="projects" class="section">
         <div class="container">
             <h2 class="title">Projects</h2>
-            <div class="columns is-multiline">
+            <div class="columns is-multiline is-mobile">
 
-                <div class="column is-one-third">
+                <div class="column is-half-mobile is-one-third-tablet">
                     <div class="box project-card" data-cat="cv" onclick="showProject('projet13')">
                         <figure class="image is-square">
                             <img src="assets/img/projects/autonomous-litewing.jpg" loading="lazy" alt="Depth map seen from the LiteWing drone's camera">
@@ -240,7 +247,7 @@
                     </div>
                 </div>
 
-                <div class="column is-one-third">
+                <div class="column is-half-mobile is-one-third-tablet">
                     <div class="box project-card" data-cat="rl" onclick="showProject('projet12')">
                         <figure class="image is-square">
                             <img src="assets/img/projects/baltic-submarine-isr.png" loading="lazy" alt="Baltic Submarine ISR — a fleet of autonomous underwater vehicles on patrol">
@@ -250,7 +257,7 @@
                     </div>
                 </div>
 
-                <div class="column is-one-third">
+                <div class="column is-half-mobile is-one-third-tablet">
                     <div class="box project-card" data-cat="cv" onclick="showProject('projet11')">
                         <figure class="image is-square">
                             <img src="assets/img/projects/kazakhstan-tanker-tracker.jpg" loading="lazy" alt="Vessel detections off Aktau on a Sentinel-1 radar pass">
@@ -260,7 +267,7 @@
                     </div>
                 </div>
 
-                <div class="column is-one-third">
+                <div class="column is-half-mobile is-one-third-tablet">
                     <div class="box project-card" data-cat="nlp" onclick="showProject('projet10')">
                         <figure class="image is-square is-wide-shot">
                             <img src="assets/img/projects/russian-media-monitor/carte-influence.png" loading="lazy" alt="Russian Media Monitor — geopolitical influence map">
@@ -270,7 +277,7 @@
                     </div>
                 </div>
 
-                <div class="column is-one-third">
+                <div class="column is-half-mobile is-one-third-tablet">
                     <div class="box project-card" data-cat="pol" onclick="showProject('projet9')">
                         <figure class="image is-square">
                             <img src="assets/img/projects/narva.jpg" loading="lazy" alt="Photomontage posted by the “Narva People's Republic” Telegram channel">
@@ -280,7 +287,7 @@
                     </div>
                 </div>
 
-                <div class="column is-one-third">
+                <div class="column is-half-mobile is-one-third-tablet">
                     <div class="box project-card" data-cat="ml" onclick="showProject('projet8')">
                         <figure class="image is-square">
                             <img src="assets/img/projects/election-clustering.png" loading="lazy" alt="Election clustering report">
@@ -290,7 +297,7 @@
                     </div>
                 </div>
 
-                <div class="column is-one-third">
+                <div class="column is-half-mobile is-one-third-tablet">
                     <div class="box project-card" data-cat="nlp" onclick="showProject('projet7')">
                         <figure class="image is-square">
                             <img src="assets/img/projects/russian-propaganda.jpg" loading="lazy" alt="Russian propaganda analysis on Ukraina.ru">
@@ -300,7 +307,7 @@
                     </div>
                 </div>
 
-                <div class="column is-one-third">
+                <div class="column is-half-mobile is-one-third-tablet">
                     <div class="box project-card" data-cat="pol" onclick="showProject('projet6')">
                         <figure class="image is-square">
                             <img src="assets/img/projects/hong-kong.jpg" loading="lazy" alt="Hong Kong 2019 protests and digital tools">
@@ -310,7 +317,7 @@
                     </div>
                 </div>
 
-                <div class="column is-one-third">
+                <div class="column is-half-mobile is-one-third-tablet">
                     <div class="box project-card" data-cat="cv" onclick="showProject('projet5')">
                         <figure class="image is-square">
                             <img src="assets/img/projects/aircraft-detection.png" loading="lazy" alt="Military Aircraft Detection">
@@ -320,7 +327,7 @@
                     </div>
                 </div>
 
-                <div class="column is-one-third">
+                <div class="column is-half-mobile is-one-third-tablet">
                     <div class="box project-card" data-cat="rl" onclick="showProject('projet4')">
                         <figure class="image is-square">
                             <img src="assets/img/projects/snake-ai.png" loading="lazy" alt="Snake AI">
@@ -330,7 +337,7 @@
                     </div>
                 </div>
 
-                <div class="column is-one-third">
+                <div class="column is-half-mobile is-one-third-tablet">
                     <div class="box project-card" data-cat="ml" onclick="showProject('projet3')">
                         <figure class="image is-square">
                             <img src="assets/img/projects/mooc-stats.png" loading="lazy" alt="Project 3">
@@ -340,7 +347,7 @@
                     </div>
                 </div>
 
-                <div class="column is-one-third">
+                <div class="column is-half-mobile is-one-third-tablet">
                     <div class="box project-card" data-cat="ml" onclick="showProject('projet2')">
                         <figure class="image is-square">
                             <img src="assets/img/projects/drone-classification-ua.png" loading="lazy" alt="Project 2">
@@ -350,7 +357,7 @@
                     </div>
                 </div>
 
-                <div class="column is-one-third">
+                <div class="column is-half-mobile is-one-third-tablet">
                     <div class="box project-card" data-cat="pol" onclick="showProject('projet1')">
                         <figure class="image is-square">
                             <img src="assets/img/projects/syria.png" loading="lazy" alt="Project 1">
